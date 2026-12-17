@@ -71,28 +71,27 @@
         ]
       },
       {
-        "begin_date": "2026-10-29",
-        "end_date": "2026-11-30",
-        "send_time": "6:00",
+        "begin_date": "2026-11-26",
+        "end_date": "2026-12-31",
+        "send_time": "5:00",
         "mail_no": 0,
         "title": 0,
         "context": 0,
         "expire": 2,
         "subject_text": {
-          "ko": "하이고/1 꼭 나여야 쓰겄댜?",
-          "en": "Oh my/1 it/3s gotta be me/1 huh?"
+          "ko": "채무자 등록을 완료했습니다.",
+          "en": "Your Debtor Registration Is Complete."
         },
         "desc_text": {
-          "ko": "뭐여/1 나를 데리고 가야 쓰겄댜?/n하~참! 보는 눈은 있구먼?/n어디 가서도 굶어 죽진 않것어./n고참 모셔 가는 값이 한두 푼 아닐 텐디/n살림 거덜 나기 전에 보태 쓰고~/n늙은이 두 번 보내지 말구/n얼릉 모시러 와야 혀.",
-          "en": "Well now/1 you wanna take me along?/nHah! You sure got an eye for folks./nYou won/3t go hungry wherever you end up./nBringin/3 in an old hand don/3t come cheap/1/nso put this to use /3fore you go broke~/nAnd don/3t make this old-timer ask twice/1/ncome fetch me quick/1 y/3hear."
+          "ko": "자금은 먼저 보내 두었습니다./n갚으실 방법은 하나뿐입니다./n저를 데리러 오시는 것./n계약서에 명시해 두었으니/1 당신만큼은/n약속을 지키는 쪽이 되어 주시길.",
+          "en": "I/3ve already sent the funds./nThere is only one way to repay them./nCome and get me./nIt/3s written in the contract/1 so you/1 at least/1/nbe the one who keeps their promise."
         },
         "from_text": {
-          "ko": "라온",
-          "en": "Raon"
+          "ko": "카네와리",
+          "en": "Kanewari"
         },
         "mail_items": [
-          [200016,10],
-          [200017,10],
+          [200040,10],
           [2,1000],
           [3,5000],
           [4,10],
@@ -101,8 +100,8 @@
         ]
       },
       {
-        "begin_date": "2026-11-19",
-        "end_date": "2026-11-19",
+        "begin_date": "2026-12-17",
+        "end_date": "2026-12-17",
         "send_time": "1:00",
         "mail_no": 0,
         "title": 0,
@@ -113,8 +112,8 @@
           "en": "Scheduled Maintenance Complete"
         },
         "desc_text": {
-          "ko": "안녕하세요/1 아가타 키우기입니다./n11월 19일(목) 정기 점검이 완료되었습니다./n/n■ 점검 내용/n/n- 소환 천장 추가/n- 아가타 전용 쁘띠 서포터 봇 추가/n- 이즈나/1 하란 메모리 추가/n- 수집소 스탯 자동 부여 추가/n- 상점 편의 개선/n- 버그 수정 및 개선/n/n기다려주신 싱커님들께 감사의 마음을 담아 점검 보상을 보내드립니다./n업데이트 상세 내용은 공식 카페의 11월 19일(목) 업데이트 예고 안내를 확인해주세요./n더욱 안정적인 서비스를 위해 최선을 다하겠습니다.",
-          "en": "Hello/1 this is AgathaIdle./nThe scheduled maintenance on November 19 (Thu) is complete./n/n■ Maintenance Details/n/n- Summon Pity Added/n- Agatha-Exclusive Petit Supporter Bots Added/n- Izuna and Haran Memories Added/n- Collector Auto Stat Assignment Added/n- Shop Convenience Improvements/n- Bug Fixes and Improvements/n/nThank you for your patience. Please enjoy the maintenance reward!/nSee the November 19 Update Preview on our official community for details."
+          "ko": "안녕하세요/1 아가타 키우기입니다./n12월 17일(목) 정기 점검이 완료되었습니다./n/n■ 점검 내용/n/n- 카네와리 신규 스킨 추가/n- 에이전트 전용 쁘띠 서포터 봇 6종 추가/n- 주말 던전 추가/n- 길드 미션 추가/n- 전술 훈련 개편 및 스킬 밸런스 조정/n- 편의성 개선 및 오류 수정/n/n기다려주신 싱커님들께 감사의 마음을 담아 점검 보상을 보내드립니다./n업데이트 상세 내용은 공식 카페의 12월 17일(목) 업데이트 예고 안내를 확인해주세요./n더욱 안정적인 서비스를 위해 최선을 다하겠습니다.",
+          "en": "Hello/1 this is AgathaIdle./nThe scheduled maintenance on December 17 (Thu) is complete./n/n■ Maintenance Details/n/n- New Kanewari Skin Added/n- 6 Agent-Exclusive Petit Supporter Bots Added/n- Weekend Dungeon Added/n- Guild Missions Added/n- Tactical Training Revamp & Skill Balance Adjustments/n- Convenience Improvements & Bug Fixes/n/nThank you for your patience. Please enjoy the maintenance reward!/nSee the December 17 Update Preview on our official community for details."
         },
         "from_text": {
           "ko": "아가타 키우기 운영팀",
